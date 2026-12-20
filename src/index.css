@@ -1,0 +1,25 @@
+@import "tailwindcss";
+#text{
+    background: linear-gradient(transparent,rgb(54, 54, 54));
+    width: 100%;
+}
+
+:root{
+    --c1:rgb(18, 59, 54);
+    --c2:rgb(62, 142, 126);
+    --c3:rgb(169, 205, 184);
+    --c4:rgb(228, 238, 234);
+
+    --c5:rgb(252, 158, 66);
+    --c6: rgb(236, 95, 74);
+    --text-color:rgb(18, 52, 88);
+}
+
+#save{
+    background: linear-gradient(to left,var(--c5),var(--c6));
+    
+}
+
+#nav{
+    background: linear-gradient(to top,var(--c2),var(--c3));
+}
