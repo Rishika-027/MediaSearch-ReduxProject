@@ -20,6 +20,14 @@ This application allows users to search for media, explore more photos using pag
 - Tailwind CSS
 - API Integration
 
+## 📸 Screenshots
+
+### Home Page
+![MediaSearch Home](<img width="1920" height="1020" alt="Screenshot 2026-12-25 214511" src="https://github.com/user-attachments/assets/dc55125b-c54c-402d-94d2-170d0d5c202a" />)
+
+### Favourite Collection
+![My Collection](<img width="1920" height="1020" alt="Screenshot 2026-12-25 214524" src="https://github.com/user-attachments/assets/15c27ac7-f6f5-4544-ba19-b1fb5096089f" />)
+
 ## 📚 What I Learned
 
 Through this project, I got hands-on experience with:
