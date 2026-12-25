@@ -11,7 +11,7 @@ const CollectionCard = ({ item }) => {
         dispatch(removeToast());
     }
     return (
-        <div className='w-80 h-80 rounded-4xl text-black shadow-2xl shadow-[rgb(18, 59, 54)] sixe-80 relative'>
+        <div className='w-70 h-80 rounded-4xl text-black shadow-2xl shadow-[rgb(18, 59, 54)] sixe-80 relative'>
             <a target='_blank' href={item.src}>
                 <img src={item.thumbnail} className="w-80 h-80 rounded-4xl object-cover mb-2 shadow-lg " />
             </a>

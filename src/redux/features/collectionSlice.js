@@ -57,9 +57,23 @@ const collectionSlice = createSlice({
                 theme: "dark",
                 transition: Flip,
             });
+        },
+
+        alreadyExistedToast: () => {
+            toast.info('Already added to the Collection', {
+                position: "top-center",
+                autoClose: 2000,
+                hideProgressBar: true,
+                closeOnClick: true,
+                pauseOnHover: true,
+                draggable: true,
+                progress: undefined,
+                theme: "dark",
+                transition: Flip,
+            });
         }
     }
 })
 
-export const { addCollection, removeCollection, clearCollection, addedToast, removeToast } = collectionSlice.actions;
+export const { addCollection, removeCollection, clearCollection, addedToast, removeToast, alreadyExistedToast } = collectionSlice.actions;
 export default collectionSlice.reducer;

@@ -1,13 +1,24 @@
 import React from 'react'
-import { useDispatch } from 'react-redux'
-import { addCollection, addedToast } from '../redux/features/collectionSlice';
+import { useDispatch, useSelector } from 'react-redux'
+import { addCollection, addedToast, alreadyExistedToast } from '../redux/features/collectionSlice';
 
 const ResultCard = ({ item }) => {
 
     const dispatch = useDispatch();
+
+    const collectionItems = useSelector((state) => state.collection.items);
     const addToCollection = (item) => {
-        dispatch(addCollection(item));
-        dispatch(addedToast());
+
+        const alreadyExisted = collectionItems.find(
+            existedItem => existedItem.id == item.id
+        )
+
+        if (alreadyExisted) {
+            dispatch(alreadyExistedToast());
+        } else {
+            dispatch(addCollection(item));
+            dispatch(addedToast());
+        }
     }
     return (
         <div className='w-80 h-80 rounded-4xl text-black shadow-2xl shadow-[rgb(18, 59, 54)] sixe-80 relative'>

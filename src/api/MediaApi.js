@@ -6,7 +6,7 @@ const UNSPLASH_KEY = import.meta.env.VITE_UNSPLASH_KEY;
 const COVERR_KEY = import.meta.env.VITE_COVERR_KEY;
 
 // If we dont pass any keys inside resp beside url, it will throw an error(u can see in App.jsx)
-export async function fetchPhotos(query, page = 1, per_page = 10) {
+export async function fetchPhotos(query, per_page = 10, page = 1) {
   const resp = await axios.get("https://api.unsplash.com/search/photos", {
     // in params we have passed "query" => here "query" simply means the search term that the user wants to search for.(go to App.jsx)
 
@@ -20,5 +20,5 @@ export async function fetchPhotos(query, page = 1, per_page = 10) {
   });
   return resp.data;
 }
-  
+
 
