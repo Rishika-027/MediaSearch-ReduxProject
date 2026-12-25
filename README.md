@@ -25,7 +25,7 @@ This application allows users to search for media, explore more photos using pag
 ### Home Page
 ![MediaSearch Home](./Screenshots/Home.png)
 
-### Favourite Collection
+### Collection Page
 ![My Collection](./Screenshots/Collection.png)
 
 ## 📚 What I Learned
